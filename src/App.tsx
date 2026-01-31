@@ -23,6 +23,7 @@ import '@ionic/react/css/display.css';
 /* Theme variables and animations (dark mode defined in variables.css) */
 import './theme/variables.css';
 import './theme/animations.css';
+import './theme/device-frame.css';
 
 setupIonicReact({
   mode: 'ios', // Consistent iOS look across platforms
@@ -30,18 +31,23 @@ setupIonicReact({
 
 const App: React.FC = () => (
   <ErrorBoundary>
-    <IonApp>
-      <IonReactRouter>
-        <IonRouterOutlet>
-          <Route exact path="/home">
-            <Home />
-          </Route>
-          <Route exact path="/">
-            <Redirect to="/home" />
-          </Route>
-        </IonRouterOutlet>
-      </IonReactRouter>
-    </IonApp>
+    <div className="device-frame-container">
+      <div className="device-frame">
+        <div className="device-frame__notch" />
+        <IonApp>
+          <IonReactRouter>
+            <IonRouterOutlet>
+              <Route exact path="/home">
+                <Home />
+              </Route>
+              <Route exact path="/">
+                <Redirect to="/home" />
+              </Route>
+            </IonRouterOutlet>
+          </IonReactRouter>
+        </IonApp>
+      </div>
+    </div>
   </ErrorBoundary>
 );
 
