@@ -1,0 +1,105 @@
+.task-card {
+  display: flex;
+  align-items: center;
+  background: var(--ion-card-background);
+  border-radius: var(--border-radius-md);
+  padding: var(--spacing-md);
+  margin-bottom: var(--spacing-sm);
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.3s ease;
+}
+
+.task-card:active {
+  transform: scale(0.98);
+}
+
+.task-card--completed {
+  opacity: 0.6;
+}
+
+.task-card--completed .task-card__title {
+  text-decoration: line-through;
+}
+
+.task-card__color-bar {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: var(--task-color, var(--ion-color-primary));
+}
+
+.task-card__content {
+  flex: 1;
+  margin-left: var(--spacing-sm);
+  min-width: 0;
+}
+
+.task-card__time {
+  font-size: 0.75rem;
+  color: var(--ion-color-medium);
+  display: block;
+  margin-bottom: var(--spacing-xs);
+}
+
+.task-card__title-row {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.task-card__icon {
+  color: var(--task-color, var(--ion-color-primary));
+  font-size: 1.25rem;
+  flex-shrink: 0;
+}
+
+.task-card__title {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--ion-text-color);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.task-card__note {
+  font-size: 0.8rem;
+  color: var(--ion-color-medium);
+  margin: var(--spacing-xs) 0 0 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.task-card__checkbox-wrapper {
+  flex-shrink: 0;
+  padding-left: var(--spacing-md);
+}
+
+.task-card__checkbox {
+  --size: 24px;
+  --checkbox-background-checked: var(--task-color, var(--ion-color-primary));
+  --border-color: var(--ion-color-medium);
+  --border-color-checked: var(--task-color, var(--ion-color-primary));
+}
+
+/* Animation when completing */
+@keyframes task-complete {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.02);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.task-card--completing {
+  animation: task-complete 0.3s ease;
+}

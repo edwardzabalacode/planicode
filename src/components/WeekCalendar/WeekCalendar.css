@@ -1,0 +1,104 @@
+.week-calendar {
+  padding: var(--spacing-md);
+  background: var(--ion-background-color);
+}
+
+.week-calendar__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-md);
+}
+
+.week-calendar__title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--ion-text-color);
+  margin: 0;
+  text-transform: capitalize;
+}
+
+.week-calendar__nav {
+  display: flex;
+  gap: var(--spacing-xs);
+}
+
+.week-calendar__nav-btn {
+  background: var(--ion-color-light);
+  border: none;
+  border-radius: var(--border-radius-sm);
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ion-text-color);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.week-calendar__nav-btn:active {
+  background: var(--ion-color-light-shade);
+}
+
+.week-calendar__nav-btn ion-icon {
+  font-size: 1.25rem;
+}
+
+.week-calendar__days {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--spacing-xs);
+}
+
+.week-calendar__day {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: var(--spacing-sm) var(--spacing-xs);
+  background: transparent;
+  border: none;
+  border-radius: var(--border-radius-md);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  min-width: 44px;
+  min-height: 60px;
+}
+
+.week-calendar__day:active {
+  background: var(--ion-color-light);
+}
+
+.week-calendar__day--selected {
+  background: var(--ion-color-primary);
+}
+
+.week-calendar__day--selected:active {
+  background: var(--ion-color-primary-shade);
+}
+
+.week-calendar__day--today:not(.week-calendar__day--selected) {
+  border: 2px solid var(--ion-color-primary);
+}
+
+.week-calendar__day-name {
+  font-size: 0.75rem;
+  color: var(--ion-color-medium);
+  text-transform: lowercase;
+  margin-bottom: var(--spacing-xs);
+}
+
+.week-calendar__day--selected .week-calendar__day-name {
+  color: var(--ion-color-primary-contrast);
+}
+
+.week-calendar__day-number {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--ion-text-color);
+}
+
+.week-calendar__day--selected .week-calendar__day-number {
+  color: var(--ion-color-primary-contrast);
+}

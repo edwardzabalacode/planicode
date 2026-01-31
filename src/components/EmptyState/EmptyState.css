@@ -1,0 +1,23 @@
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-xl) var(--spacing-md);
+  text-align: center;
+  min-height: 200px;
+}
+
+.empty-state__icon {
+  font-size: 4rem;
+  color: var(--ion-color-medium);
+  margin-bottom: var(--spacing-md);
+  opacity: 0.5;
+}
+
+.empty-state__message {
+  font-size: 1rem;
+  color: var(--ion-color-medium);
+  margin: 0;
+  max-width: 250px;
+}

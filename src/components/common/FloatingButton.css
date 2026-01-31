@@ -1,0 +1,18 @@
+.floating-button {
+  --ion-fab-button-padding: 16px;
+}
+
+.floating-button ion-fab-button {
+  --background: var(--ion-color-primary);
+  --background-activated: var(--ion-color-primary-shade);
+  --box-shadow: var(--shadow-lg);
+  transition: transform 0.2s ease;
+}
+
+.floating-button ion-fab-button:active {
+  transform: scale(0.95);
+}
+
+.floating-button ion-icon {
+  font-size: 1.5rem;
+}

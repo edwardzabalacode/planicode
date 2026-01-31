@@ -1,0 +1,12 @@
+.calendar-modal__content {
+  --background: var(--ion-background-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.calendar-modal__datetime {
+  --background: var(--ion-background-color);
+  width: 100%;
+  max-width: 400px;
+}

@@ -1,0 +1,67 @@
+.home-content {
+  --background: var(--ion-background-color);
+}
+
+.home-header {
+  display: flex;
+  justify-content: flex-end;
+  padding: var(--spacing-md);
+  padding-top: calc(var(--spacing-md) + var(--ion-safe-area-top, 0px));
+}
+
+.home-header__icons {
+  display: flex;
+  gap: var(--spacing-sm);
+}
+
+.home-header__icon-btn {
+  background: transparent;
+  border: none;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ion-text-color);
+  cursor: pointer;
+  border-radius: var(--border-radius-sm);
+  transition: background-color 0.2s ease;
+  position: relative;
+}
+
+.home-header__badge {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  background: var(--ion-color-danger);
+  color: white;
+  font-size: 0.65rem;
+  font-weight: 600;
+  min-width: 16px;
+  height: 16px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 4px;
+}
+
+.home-header__icon-btn:active {
+  background: var(--ion-color-light);
+}
+
+.home-header__icon-btn ion-icon {
+  font-size: 1.5rem;
+}
+
+.home-tasks {
+  padding: var(--spacing-md);
+  padding-bottom: calc(var(--spacing-xl) + 80px);
+}
+
+.home-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 200px;
+}

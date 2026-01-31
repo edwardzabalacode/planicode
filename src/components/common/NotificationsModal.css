@@ -1,0 +1,28 @@
+.notifications-modal__content {
+  --background: var(--ion-background-color);
+}
+
+.notifications-modal__list {
+  padding: var(--spacing-md);
+}
+
+.notifications-modal__empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  min-height: 300px;
+  text-align: center;
+  color: var(--ion-color-medium);
+}
+
+.notifications-modal__empty-icon {
+  font-size: 4rem;
+  margin-bottom: var(--spacing-md);
+  opacity: 0.5;
+}
+
+.notifications-modal__empty p {
+  font-size: 1rem;
+}

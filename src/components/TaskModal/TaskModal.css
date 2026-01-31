@@ -1,0 +1,268 @@
+.task-modal {
+  --background: var(--ion-modal-background);
+}
+
+.task-modal__content {
+  --padding-start: var(--spacing-md);
+  --padding-end: var(--spacing-md);
+  --padding-top: var(--spacing-md);
+  --padding-bottom: var(--spacing-xl);
+}
+
+.task-modal__section {
+  margin-bottom: var(--spacing-lg);
+}
+
+.task-modal__label {
+  display: block;
+  font-size: 0.875rem;
+  color: var(--ion-color-medium);
+  margin-bottom: var(--spacing-sm);
+}
+
+.task-modal__input-wrapper {
+  display: flex;
+  align-items: center;
+  background: var(--ion-card-background);
+  border-radius: var(--border-radius-md);
+  padding: var(--spacing-xs) var(--spacing-md);
+}
+
+.task-modal__input-icon {
+  color: var(--ion-color-primary);
+  font-size: 1.25rem;
+  margin-right: var(--spacing-sm);
+}
+
+.task-modal__input {
+  --background: transparent;
+  --padding-start: 0;
+  --padding-end: 0;
+}
+
+.task-modal__textarea {
+  --background: var(--ion-card-background);
+  --padding-start: var(--spacing-md);
+  --padding-end: var(--spacing-md);
+  --padding-top: var(--spacing-sm);
+  --padding-bottom: var(--spacing-sm);
+  border-radius: var(--border-radius-md);
+}
+
+.task-modal__actions {
+  margin-top: var(--spacing-xl);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.task-modal__save-btn {
+  --background: var(--ion-color-primary);
+  --border-radius: var(--border-radius-md);
+}
+
+.task-modal__delete-btn {
+  --border-radius: var(--border-radius-md);
+}
+
+/* Frequency Tabs */
+.frequency-tabs {
+  margin-bottom: var(--spacing-lg);
+  --background: var(--ion-card-background);
+  border-radius: var(--border-radius-md);
+}
+
+.frequency-tabs ion-segment-button {
+  --indicator-color: var(--ion-color-primary);
+  --color: var(--ion-color-medium);
+  --color-checked: #ffffff;
+  font-size: 0.8rem;
+  min-height: 40px;
+}
+
+/* Duration Selector */
+.duration-selector {
+  margin-bottom: var(--spacing-lg);
+}
+
+.duration-selector__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-xs);
+}
+
+.duration-selector__chip {
+  --background: var(--ion-card-background);
+  --color: var(--ion-text-color);
+  margin: 0;
+}
+
+.duration-selector__chip--selected {
+  --background: var(--ion-color-primary);
+  --color: var(--ion-color-primary-contrast);
+}
+
+/* Color Picker */
+.color-picker {
+  margin-bottom: var(--spacing-lg);
+}
+
+.color-picker__colors {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-sm);
+}
+
+.color-picker__color {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease;
+}
+
+.color-picker__color:active {
+  transform: scale(0.95);
+}
+
+.color-picker__color--selected {
+  border-color: var(--ion-text-color);
+}
+
+.color-picker__color ion-icon {
+  color: var(--ion-color-dark-contrast);
+  font-size: 1rem;
+}
+
+/* Reminder Options */
+.reminder-options {
+  margin-bottom: var(--spacing-lg);
+}
+
+.reminder-options__list {
+  background: transparent;
+  padding: 0;
+}
+
+.reminder-options__item {
+  --background: var(--ion-card-background);
+  --padding-start: var(--spacing-md);
+  --inner-padding-end: var(--spacing-md);
+  --min-height: 44px;
+  margin-bottom: var(--spacing-xs);
+  border-radius: var(--border-radius-sm);
+}
+
+.reminder-options__item ion-checkbox {
+  --size: 20px;
+  --checkbox-background-checked: var(--ion-color-primary);
+  --border-color: var(--ion-color-medium);
+  --border-color-checked: var(--ion-color-primary);
+  margin-right: var(--spacing-sm);
+}
+
+/* DateTime Picker */
+.datetime-picker {
+  margin-bottom: var(--spacing-lg);
+}
+
+.datetime-picker__row {
+  display: flex;
+  gap: var(--spacing-md);
+}
+
+.datetime-picker__field {
+  flex: 1;
+}
+
+.datetime-picker__button {
+  width: 100%;
+  background: var(--ion-card-background);
+  border: none;
+  border-radius: var(--border-radius-md);
+  padding: var(--spacing-md);
+  color: var(--ion-text-color);
+  text-align: left;
+  cursor: pointer;
+  font-size: 0.9rem;
+  text-transform: capitalize;
+}
+
+.datetime-picker__button:active {
+  background: var(--ion-color-light-shade);
+}
+
+.datetime-picker__modal {
+  --width: 90%;
+  --max-width: 350px;
+  --height: auto;
+  --border-radius: var(--border-radius-lg);
+}
+
+.datetime-picker__datetime {
+  --background: var(--ion-modal-background);
+}
+
+/* Duration Picker Modal */
+.duration-picker-modal {
+  --width: 90%;
+  --max-width: 320px;
+  --height: 380px;
+  --border-radius: var(--border-radius-lg);
+}
+
+.duration-picker-content {
+  --background: var(--ion-modal-background);
+}
+
+.duration-picker__container {
+  display: flex;
+  gap: var(--spacing-md);
+  padding: var(--spacing-md);
+  height: 100%;
+}
+
+.duration-picker__column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+  overflow-y: auto;
+  padding-bottom: var(--spacing-lg);
+}
+
+.duration-picker__label {
+  font-size: 0.85rem;
+  color: var(--ion-color-medium);
+  text-align: center;
+  padding: var(--spacing-sm) 0;
+  position: sticky;
+  top: 0;
+  background: var(--ion-modal-background);
+  z-index: 1;
+}
+
+.duration-picker__option {
+  background: var(--ion-card-background);
+  border: none;
+  border-radius: var(--border-radius-sm);
+  padding: var(--spacing-md);
+  color: var(--ion-text-color);
+  font-size: 1rem;
+  cursor: pointer;
+  text-align: center;
+  transition: background-color 0.2s ease;
+}
+
+.duration-picker__option:active {
+  background: var(--ion-color-light-shade);
+}
+
+.duration-picker__option--selected {
+  background: var(--ion-color-primary);
+  color: var(--ion-color-primary-contrast);
+}
